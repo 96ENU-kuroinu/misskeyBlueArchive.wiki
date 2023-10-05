@@ -123,7 +123,7 @@ init()
 
 ## ひらがなをデコ文字にする
 
-+ [元ノート](https://misskey.io/notes/9byse6wgx0)()
++ [元ノート](https://misskey.io/notes/9byse6wgx0)(使い方などはこちらを参照)
 
 <details>
 <summary>コードを見る</summary><div>
