@@ -1,5 +1,9 @@
 # プラグイン集
 ## チャンネル外のノートをチャンネル内にリノートするやつ
+
+似たような機能があると思うので、それぞれ掲載元の使い方を確認して自分にあったプラグインを導入してください。
+
+### 1
 + [元ノート](https://misskey.io/notes/9h1tq1txd7)(使い方などはこちらを参照)
 
 <details>
@@ -26,6 +30,40 @@ note
 }
 
 Plugin:register_note_action(`{CHANNEL_NAME}にリノート` renoteToChannel)
+```
+
+</div></details>
+
+### 2
++ [元リポジトリ](https://github.com/hi97/Misskey-Plugins/blob/master/plugins/renote_to_channels.is)(ソースの転載許可いただいています)
+
+<details>
+<summary>コードを見る</summary><div>
+
+```js
+/// @ 0.13.3
+### {
+  name: "フォロー中またはお気に入りのチャンネルにRenote",
+  version: "1.0",
+  author: "hi97",
+  description: "選んだチャンネルにRenote",
+  permissions: ["write:notes", "read:channels"],
+  config: null
+}
+
+let LIMIT = 100
+let followedChannels = Mk:api("channels/followed", {limit: LIMIT})
+let myFavoritesChannels = Mk:api("channels/my-favorites", {limit: LIMIT})
+let channels = followedChannels.concat(myFavoritesChannels)
+each (let channel, channels) {
+  let CHANNEL_ID = channel.id
+  let CHANNEL_NAME = channel.name
+  Plugin:register_note_action(`Renote to {CHANNEL_NAME}`, @(note) {
+    Mk:api("notes/create", { channelId: CHANNEL_ID, renoteId: note.id })
+    Mk:dialog("", `Renoted to {CHANNEL_NAME}`, "success")
+    note
+  })
+}
 ```
 
 </div></details>
