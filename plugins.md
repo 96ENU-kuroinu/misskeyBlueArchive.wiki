@@ -68,6 +68,69 @@ each (let channel, channels) {
 
 </div></details>
 
+### 3
+
++ [元ノート](https://misskey.io/notes/9byd9ossey)(使い方などはこちらを参照)
+
+<details>
+<summary>コードを見る</summary><div>
+
+```js
+/// @ 0.12.4
+### {
+  name: "チャンネルにリノート"
+  version: "1.0"
+  author: "BcS114"
+  description: "選んだチャンネルにリノートします"
+  permissions: ["write:notes","read:channels"]
+  config: null
+}
+
+var channels = Mk:api("channels/followed" {})
+each (let channel, channels) {
+  let CHANNEL_ID = channel.id
+  let CHANNEL_NAME = channel.name
+  Plugin:register_note_action(`{CHANNEL_NAME}にリノート` @(note){
+    Mk:api("notes/create" { channelId: CHANNEL_ID renoteId: note.id })
+    Mk:dialog("" `{CHANNEL_NAME}にリノートしました`)
+    note
+  })
+}
+```
+
+</div></details>
+
+### 4
++ [元ノート](https://misskey.io/notes/9dp7idvvqm)(使い方などはこちらを参照)
+
+<details>
+<summary>コードを見る</summary><div>
+
+```js
+/// @ 0.12.4
+### {
+  name: "お気に入りチャンネルにリノート"
+  version: "1.0"
+  author: "__sliver"
+  description: "favoriteチャンネルにRN"
+  permissions: ["write:notes","read:channels"]
+  config: null
+}
+
+var channels = Mk:api("channels/my-favorites" {limit: 20})
+each (let channel, channels) {
+  let CHANNEL_ID = channel.id
+  let CHANNEL_NAME = channel.name
+  Plugin:register_note_action(`RN to ☆{CHANNEL_NAME}` @(note){
+    Mk:api("notes/create" { channelId: CHANNEL_ID renoteId: note.id })
+    Mk:dialog("" `{CHANNEL_NAME}にリノートしました`)
+    note
+  })
+}
+```
+
+</div></details>
+
 ## おさわりタイマー
 + [元ノート](https://misskey.io/notes/9i88jffjxp)(使い方などはこちらを参照)
 
