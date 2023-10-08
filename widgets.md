@@ -42,7 +42,7 @@ Ui:render([
 <summary>コードを見る</summary><div>
 
 ```js
-var nowDate         = Date:second()
+var nowDate         = Date:day()
 var mod             = 0
 var showText        = ""
 // 定型文
@@ -57,7 +57,7 @@ let INTERVAL_SEC    = 1
     showText = ""
 
     mod = nowDate % 3
-    showText = [HEADER,WANTEDS[mod]].join()
+    showText = [HEADER, WANTEDS[mod]].join()
 
     Ui:render([
         Ui:C:mfm({
