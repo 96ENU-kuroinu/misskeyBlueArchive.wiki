@@ -34,3 +34,42 @@ Ui:render([
 ```
 
 </div></details>
+
+## 日付に対応してどの指名手配をやるべきか教えてくれるやつ
++ 日付を3で割って、どの指名手配をやるべきか表示します。
+    + 全ての指名手配をムラなくやりたい先生におすすめ。
+<details>
+<summary>コードを見る</summary><div>
+
+```js
+var nowDate         = Date:second()
+var mod             = 0
+var showText        = ""
+// 定型文
+let HEADER          = ":buruaka: 今日の指名手配："
+// 指名手配項目
+let WANTEDS         = ["ハイウェイ", "線路", "校舎"]
+// 描画間隔
+let INTERVAL_SEC    = 1
+
+@updateText(){
+    nowDate = Date:day()
+    showText = ""
+
+    mod = nowDate % 3
+    showText = [HEADER,WANTEDS[mod]].join()
+
+    Ui:render([
+        Ui:C:mfm({
+            text: showText // 表示するテキスト
+        })
+    ])
+
+    // テキスト更新
+    Async:timeout(INTERVAL_SEC, @(){updateText()})
+}
+
+updateText()
+```
+
+</div></details>
