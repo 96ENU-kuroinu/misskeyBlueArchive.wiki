@@ -1,4 +1,5 @@
 # プラグイン集
++ プラグインのインストール方法については[こちら](how2InstallPlugins)を参照してください。
 ## チャンネル外のノートをチャンネル内にリノートするやつ
 
 似たような機能があると思うので、それぞれ掲載元の使い方を確認して自分にあったプラグインを導入してください。
@@ -155,7 +156,7 @@ let stop_fn = @(){}
   Mk:save("blueTimer_cafe_hour" Date:hour())
   let hour = Mk:load("blueTimer_cafe_hour")
   if ((hour < 16) && (hour >= 13)) return "16:00"
-  elif ((hour < 4) && (hour >= 1)) return "04:00" 
+  elif ((hour < 4) && (hour >= 1)) return "04:00"
   else return `{nimoji(((hour + 3) % 24).to_str())}:{nimoji(Date:minute().to_str())}`
 }
 
@@ -187,14 +188,14 @@ let stop_fn = @(){}
       children: [
         Ui:C:mfm({text: ":_o::_sa::_wa::_ri: タイマー" size: 1.3 bold: true } "title")
         Ui:C:button({text: "おさわり完了！" onClick: cafe rounded: true disabled: false size: 1.2} "cafe_button")
-      ] 
+      ]
       align: 'center' bgColor: '#0c1210' fgColor: '#dee7e4' font: 'Hiragino Maru Gothic Pro,BIZ UDGothic,Roboto,HelveticaNeue,Arial,sans-serif' borderWidth: 15 borderColor: '#fff' padding: 5 rounded: true hidden: bool} "container1")
     Ui:C:container({
       children: [
         Ui:C:mfm({text: ":_o::_sa::_wa::_ri: タイマー" size: 1.3 bold: true } "title")
         Ui:C:mfm({text: Mk:load("blueTimer_cafe_touch") size: 1.3} "result")
         Ui:C:button({text: "キャンセル" onClick: cafe rounded: true disabled: false} "reset_button")
-      ] 
+      ]
       align: 'center' bgColor: '#0c1210' fgColor: '#dee7e4' font: 'Hiragino Maru Gothic Pro,BIZ UDGothic,Roboto,HelveticaNeue,Arial,sans-serif' borderWidth: 15 borderColor: '#fff' padding: 5 rounded: true hidden: !bool} "container2")
   ])
 }
@@ -204,7 +205,7 @@ let stop_fn = @(){}
     Mk:save("blueTimer_init" true)
     Mk:save("blueTimer_cafe" Date:now())
     Mk:save("blueTimer_cafe_touch" "カフェタッチ可能！")
-    Mk:save("blueTimer_cafe_touch_bool" false) 
+    Mk:save("blueTimer_cafe_touch_bool" false)
   }
   if Mk:load("blueTimer_cafe_touch_bool") {
     let time = Mk:load("blueTimer_cafe") - Date:now()
@@ -269,7 +270,7 @@ let dict = {
         wave: "～",
         question_mark: "？",
         exclamation_mark: "！",
-    
+
     },
     row: {
         a: "あかさたなはまやらわぁゃがざだばぱ",
@@ -284,22 +285,22 @@ let dict = {
 @Transform(s){
     var vowel = ""
     var constant = ""
-    
+
     let column = dict.column
     let row = dict.row
-    
+
     Obj:keys(column).map(@(v){
         if (Obj:get(column, v).incl(s)) {
             vowel = v
         }
     })
-    
+
     Obj:keys(row).map(@(c){
         if (Obj:get(row, c).incl(s)) {
             constant = c
         }
     })
-    
+
     if (vowel != "" || constant != "") {
         [":_", vowel, constant, ":"].join()
     } else {

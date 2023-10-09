@@ -1,5 +1,6 @@
 # ブルーアーカイ部 総合用 Wiki
 + [プラグイン集](plugins)
+    + [プラグイン導入手順](how2InstallPlugins)
 + [ウィジェット集](widgets)
 + [同人誌即売会スケジュール](fanzineEventSchedules)
 

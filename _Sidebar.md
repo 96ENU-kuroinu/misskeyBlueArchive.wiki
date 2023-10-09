@@ -1,4 +1,5 @@
 + [トップページ](Home)
 + [同人誌即売会スケジュール](fanzineEventSchedules)
 + [プラグイン集](plugins)
+    + [プラグイン導入手順](how2InstallPlugins)
 + [ウィジェット集](widgets)
