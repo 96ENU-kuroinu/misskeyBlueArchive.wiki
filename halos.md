@@ -3,200 +3,200 @@
 ## アカリ
 
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_akari.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_akari.png" width="200px">
 </div>
 
 ## アコ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_ako.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_ako.png" width="200px">
 </div>
 
 
 ## アリス
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_aris.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_aris.png" width="200px">
 </div>
 
 ## アル
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_aru.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_aru.png" width="200px">
 </div>
 
 
 ## イロハ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_iroha.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_iroha.png" width="200px">
 </div>
 
 
 ## カヤ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kaya.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kaya.png" width="200px">
 </div>
 
 ## カヨコ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kayoko.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kayoko.png" width="200px">
 </div>
 
 ## カンナ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kannna.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kannna.png" width="200px">
 </div>
 
 ## コハル
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_koharu.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_koharu.png" width="200px">
 </div>
 
 ## サオリ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_saori.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_saori.png" width="200px">
 </div>
 
 ## サキ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_saki.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_saki.png" width="200px">
 </div>
 
 ## シミコ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shimiko.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shimiko.png" width="200px">
 </div>
 
 ## ジュリ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_juri.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_juri.png" width="200px">
 </div>
 
 ## シロコ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shiroko.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shiroko.png" width="200px">
 </div>
 
 ## セイア
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_seia.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_seia.png" width="200px">
 </div>
 
 ## セリカ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_serika.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_serika.png" width="200px">
 </div>
 
 ## セリナ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_serina.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_serina.png" width="200px">
 </div>
 
 ## ソラ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_sora.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_sora.png" width="200px">
 </div>
 
 ## タカネ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_takane.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_takane.png" width="200px">
 </div>
 
 ## チェリノ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_cherino.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_cherino.png" width="200px">
 </div>
 
 ## チヒロ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_chihiro.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_chihiro.png" width="200px">
 </div>
 
 ## デフォルト
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mob.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mob.png" width="200px">
 </div>
 
 ## ナギサ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_nagisa.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_nagisa.png" width="200px">
 </div>
 
 ## ハイネ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haine.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haine.png" width="200px">
 </div>
 
 ## ハスミ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hasumi.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hasumi.png" width="200px">
 </div>
 
 ## ハナコ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hanako.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hanako.png" width="200px">
 </div>
 
 ## ハルカ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haruka.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haruka.png" width="200px">
 </div>
 
 ## ハルナ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haruna.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haruna.png" width="200px">
 </div>
 
 ## ヒヨリ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hiyori.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hiyori.png" width="200px">
 </div>
 
 ## ホシノ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hoshino.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hoshino.png" width="200px">
 </div>
 
 ## マシロ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mashiro.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mashiro.png" width="200px">
 </div>
 
 ## マリナ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_marina.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_marina.png" width="200px">
 </div>
 
 ## ミドリ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_midori.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_midori.png" width="200px">
 </div>
 
 ## ミユ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_miyu.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_miyu.png" width="200px">
 </div>
 
 ## モエ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_moe.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_moe.png" width="200px">
 </div>
 
 ## モモイ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_momoi.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_momoi.png" width="200px">
 </div>
 
 ## ヤクモ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yakumo.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yakumo.png" width="200px">
 </div>
 
 ## ユズ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yuzu.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yuzu.png" width="200px">
 </div>
 
 ## 親衛隊
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shineitai.png">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shineitai.png" width="200px">
 </div>
 
 [^1]: 作りやすさを優先しているため、完全に一致するデザインではありません。ご了承ください
