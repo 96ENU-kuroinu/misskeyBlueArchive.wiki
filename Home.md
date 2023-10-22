@@ -2,6 +2,7 @@
 + [プラグイン集](plugins)
     + [プラグイン導入手順](how2InstallPlugins)
 + [ウィジェット集](widgets)
++ [ヘイロー素材集](halos)
 + [同人誌即売会スケジュール](fanzineEventSchedules)
 + [関連Discordサーバ一覧](discords)
 
