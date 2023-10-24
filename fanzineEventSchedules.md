@@ -1,4 +1,8 @@
 # 同人誌即売会スケジュール
+
+<details>
+<summary>2023年</summary><div>
+
 ## [清渓川で会いましょう](https://www.chgshow.org/)
 ### 日程
 + 2023/10/08(日)
@@ -34,9 +38,23 @@
 ### 会場
 + 東京ビッグサイト
 
+</div></details>
+
+<details>
+<summary>2024年</summary><div>
+
 ## [青春の方舟 2024 冬](https://www.aoboo.jp/event/item/p0117.html)
 ### 日程
 + 2024/01/14(日)
 + 11:00～15:00
 ### 会場
 + インテックス大阪4-5号館
+
+## [Sanctum Archive chapter.4](https://checow.com/event/sanctum)
+### 日程
++ 2024/1/20(土)
++ 12:00～15:00
+### 会場
++ 大田区産業プラザPiO 大展示ホール
+
+</div></details>
