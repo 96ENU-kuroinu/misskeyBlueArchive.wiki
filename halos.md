@@ -41,7 +41,7 @@
 
 ## カンナ
 <div style="text-align:center">
-    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kannna.png" width="200px">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kanna.png" width="200px">
 </div>
 
 ## コハル
