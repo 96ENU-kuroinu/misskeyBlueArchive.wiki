@@ -11,10 +11,14 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_angel24.png" width="200px">
 </div>
 
-
 ## ゲヘナ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_gehenna.png" width="200px">
+</div>
+
+## ハルナの帽子のエンブレム
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_harunaCapEmblem.png" width="200px">
 </div>
 
 ## ミレニアムサイエンススクール
