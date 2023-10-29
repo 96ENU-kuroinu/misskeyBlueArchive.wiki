@@ -1,7 +1,6 @@
 # ヘイロー素材
-当Wiki管理人が作成したヘイロー素材です[^1]。 公式画像をそのまま使いにくい場合などにどうぞ。
+当Wiki管理人が作成したヘイロー素材です。 公式画像をそのまま使いにくい場合などにどうぞ。
 ## アカリ
-
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_akari.png" width="200px">
 </div>
@@ -22,6 +21,10 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_aru.png" width="200px">
 </div>
 
+## イロハ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_izumi.png" width="200px">
+</div>
 
 ## イロハ
 <div style="text-align:center">
@@ -67,6 +70,11 @@
 ## ジュリ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_juri.png" width="200px">
+</div>
+
+## ジュンコ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_junko.png" width="200px">
 </div>
 
 ## シロコ
@@ -198,5 +206,3 @@
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shineitai.png" width="200px">
 </div>
-
-[^1]: 作りやすさを優先しているため、完全に一致するデザインではありません。ご了承ください
