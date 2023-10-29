@@ -21,7 +21,7 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_aru.png" width="200px">
 </div>
 
-## イロハ
+## イズミ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_izumi.png" width="200px">
 </div>
