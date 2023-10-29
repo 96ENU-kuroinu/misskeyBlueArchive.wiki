@@ -1,5 +1,8 @@
 # ヘイロー素材
 当Wiki管理人が作成したヘイロー素材です。 公式画像をそのまま使いにくい場合などにどうぞ。
+<details>
+<summary>あ行</summary><div>
+
 ## アカリ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_akari.png" width="200px">
@@ -31,6 +34,10 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_iroha.png" width="200px">
 </div>
 
+</div></details>
+
+<details>
+<summary>か行</summary><div>
 
 ## カヤ
 <div style="text-align:center">
@@ -51,6 +58,11 @@
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_koharu.png" width="200px">
 </div>
+
+</div></details>
+
+<details>
+<summary>さ行</summary><div>
 
 ## サオリ
 <div style="text-align:center">
@@ -102,6 +114,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_sora.png" width="200px">
 </div>
 
+</div></details>
+
+<details>
+<summary>た行</summary><div>
+
 ## タカネ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_takane.png" width="200px">
@@ -122,10 +139,20 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mob.png" width="200px">
 </div>
 
+</div></details>
+
+<details>
+<summary>な行</summary><div>
+
 ## ナギサ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_nagisa.png" width="200px">
 </div>
+
+</div></details>
+
+<details>
+<summary>は行</summary><div>
 
 ## ハイネ
 <div style="text-align:center">
@@ -162,6 +189,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hoshino.png" width="200px">
 </div>
 
+</div></details>
+
+<details>
+<summary>ま行</summary><div>
+
 ## マシロ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mashiro.png" width="200px">
@@ -192,6 +224,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_momoi.png" width="200px">
 </div>
 
+</div></details>
+
+<details>
+<summary>や行</summary><div>
+
 ## ヤクモ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yakumo.png" width="200px">
@@ -202,7 +239,14 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yuzu.png" width="200px">
 </div>
 
+</div></details>
+
+<details>
+<summary>その他</summary><div>
+
 ## 親衛隊
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shineitai.png" width="200px">
 </div>
+
+</div></details>
