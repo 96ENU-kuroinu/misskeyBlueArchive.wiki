@@ -145,6 +145,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_mob.png" width="200px">
 </div>
 
+## トキ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_toki.png" width="200px">
+</div>
+
 </div></details>
 
 <details>
@@ -243,6 +248,16 @@
 ## ユズ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_yuzu.png" width="200px">
+</div>
+
+</div></details>
+
+<details>
+<summary>ら行</summary><div>
+
+## レイサ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_reisa.png" width="200px">
 </div>
 
 </div></details>
