@@ -7,8 +7,11 @@
     + APEX、VALORANTなど、総合部の先生たちで集まってFPSをやることに特化したサーバ
     + APEXは一定の人数集まったらカスタム開催したり
 
-+ [ブルーアーカイ部 温泉原稿合宿企画室](https://discord.gg/25QDf23k)
++ [ブルーアーカイ部 温泉原稿合宿企画室](https://discord.gg/tjDD4bGu6K)
     + 創作している先生たちで温泉旅館に泊まって作業合宿しようという企画を練るためのサーバ
     + まだメンバーあつめてるだけの段階で模索中
 
-+ [ブルーアーカイ部 MTGA同好会](https://discord.gg/kJ4uFGf52M)
++ [ブルーアーカイ部 MTGA同好会](https://discord.gg/aUbtv2yxPD)
+    + Magic:The Gathering で遊ぶことに特化したサーバ
+    + 主にArenaでの対戦募集やカードについての談義など
+    + 部員募集中
