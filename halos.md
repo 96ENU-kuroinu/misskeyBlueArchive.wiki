@@ -255,6 +255,11 @@
 <details>
 <summary>ら行</summary><div>
 
+## ルミ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_rumi.png" width="200px">
+</div>
+
 ## レイサ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_reisa.png" width="200px">
