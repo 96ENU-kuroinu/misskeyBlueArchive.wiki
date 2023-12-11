@@ -40,6 +40,16 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_iroha.png" width="200px">
 </div>
 
+## ウタハ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_utaha.png" width="200px">
+</div>
+
+## エイミ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_eimi.png" width="200px">
+</div>
+
 </div></details>
 
 <details>
