@@ -25,6 +25,7 @@
 |[せんせーのアーカイブ11](https://twitter.com/puni_blue/status/1716088398992306421?s=21&t=A8pDNkc2AFqggmKUWAH_8g)|03/24(日)|時間未定|東京都立産業貿易センター|
 |[清渓川で会いましょう２](https://www.chgshow.org/)|04/21(日)|12:00～15:30|川崎産業振興会館|
 |[聖園ミカオンリー同人誌即売会『未完成な希望の君』](http://www.mamo.sakura.ne.jp/mikahbd/)|05/05(日)|11:30～14:30|錦商会館6F|
+|[先生、名古屋でも頑張っていきましょう！ 2](https://bluearchive.delacreation.net)|06/08(土)|12:30～16:00|名古屋国際会議場　展示室211+212|
 |[青春の方舟(福岡)](https://www.akaboo.jp/event/item/20197766.html)|07/15(月)|12:00～16:00|マリンメッセ福岡A館|
 
 </div></details>
