@@ -75,6 +75,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_koharu.png" width="200px">
 </div>
 
+## コユキ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_koyuki.png" width="200px">
+</div>
+
 </div></details>
 
 <details>
