@@ -27,5 +27,6 @@
 |[聖園ミカオンリー同人誌即売会『未完成な希望の君』](http://www.mamo.sakura.ne.jp/mikahbd/)|05/05(日)|11:30～14:30|錦商会館6F|
 |[先生、名古屋でも頑張っていきましょう！ 2](https://bluearchive.delacreation.net)|06/08(土)|12:30～16:00|名古屋国際会議場　展示室211+212|
 |[青春の方舟(福岡)](https://www.akaboo.jp/event/item/20197766.html)|07/15(月)|12:00～16:00|マリンメッセ福岡A館|
+|[コミックマーケット104(夏コミ)](https://www.comiket.co.jp/info-a/C103/C103Info.html#N400)|08/11(日)|10:30～16:00|東京ビッグサイト|
 
 </div></details>
