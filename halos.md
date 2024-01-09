@@ -55,6 +55,11 @@
 <details>
 <summary>か行</summary><div>
 
+## カホ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kaho.png" width="200px">
+</div>
+
 ## カヤ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kaya.png" width="200px">
@@ -173,6 +178,11 @@
 ## ナギサ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_nagisa.png" width="200px">
+</div>
+
+## ニヤ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_niya.png" width="200px">
 </div>
 
 </div></details>
