@@ -1,7 +1,7 @@
 # ロゴ素材
 当Wiki管理人が作成したロゴ素材です。 公式画像をそのまま使いにくい場合などにどうぞ。
-## ヴァルキューレ
 
+## ヴァルキューレ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_valkyrie.png" width="200px">
 </div>
@@ -15,6 +15,13 @@
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_gehenna.png" width="200px">
 </div>
+
+## サヤ 耳のバーコード
+バーコードの詳細は不明なため、JANコード`532180894380`で生成しています。
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_saya_barCode.png" width="200px">
+</div>
+
 
 ## トリニティ校章(シンプル版)
 <div style="text-align:center">
