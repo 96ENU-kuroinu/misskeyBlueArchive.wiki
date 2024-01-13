@@ -100,6 +100,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_saki.png" width="200px">
 </div>
 
+## サヤ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_saya.png" width="200px">
+</div>
+
 ## シミコ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_shimiko.png" width="200px">
@@ -294,6 +299,11 @@
 
 <details>
 <summary>その他</summary><div>
+
+## 温泉開発部員
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_onsen.png" width="200px">
+</div>
 
 ## 親衛隊
 <div style="text-align:center">
