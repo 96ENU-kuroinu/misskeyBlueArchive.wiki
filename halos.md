@@ -55,6 +55,11 @@
 <details>
 <summary>か行</summary><div>
 
+## カスミ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kasumi.png" width="200px">
+</div>
+
 ## カホ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kaho.png" width="200px">
