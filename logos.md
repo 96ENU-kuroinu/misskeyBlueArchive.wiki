@@ -22,7 +22,6 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_saya_barCode.png" width="200px">
 </div>
 
-
 ## トリニティ校章(シンプル版)
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_trinity_simple.png" width="200px">
