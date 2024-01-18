@@ -37,6 +37,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_millenniumScience.png" width="200px">
 </div>
 
+## ミユの水筒
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_miyuWatarBottle.png" width="200px">
+</div>
+
 ## 正義実現委員会 腕章
 フォント：[Guyford Blackletter](https://fontmeme.com/jfont/guyford-blackletter-font/)
 
