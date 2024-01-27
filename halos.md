@@ -255,6 +255,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_midori.png" width="200px">
 </div>
 
+## ミヤコ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_miyako.png" width="200px">
+</div>
+
 ## ミユ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_miyu.png" width="200px">
