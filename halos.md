@@ -80,6 +80,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kanna.png" width="200px">
 </div>
 
+## コトリ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kotori.png" width="200px">
+</div>
+
 ## コハル
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_koharu.png" width="200px">
