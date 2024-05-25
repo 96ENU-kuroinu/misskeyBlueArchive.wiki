@@ -13,6 +13,10 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_ako.png" width="200px">
 </div>
 
+## アズサ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_azusa.png" width="200px">
+</div>
 
 ## アリス
 <div style="text-align:center">
@@ -33,7 +37,6 @@
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_ichika.png" width="200px">
 </div>
-
 
 ## イロハ
 <div style="text-align:center">
@@ -193,6 +196,11 @@
 ## ナギサ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_nagisa.png" width="200px">
+</div>
+
+## ナツ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_natsu.png" width="200px">
 </div>
 
 ## ニヤ
