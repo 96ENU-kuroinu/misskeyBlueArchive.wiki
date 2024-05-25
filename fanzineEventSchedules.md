@@ -28,5 +28,17 @@
 |[先生、名古屋でも頑張っていきましょう！ 2](https://bluearchive.delacreation.net)|06/08(土)|12:30～16:00|[名古屋国際会議場　展示室211+212](https://maps.app.goo.gl/tvrQ88B6sTPRgsLW7)|
 |[青春の方舟(福岡)](https://www.akaboo.jp/event/item/20197766.html)|07/15(月)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
 |[コミックマーケット104(夏コミ)](https://www.comiket.co.jp/info-a/C103/C103Info.html#N400)|08/11(日)|10:30～16:00|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
+|[青春の方舟 2024夏](https://www.aoboo.jp/event/item/p0108.html)|09/08(日)|11:00〜15:00|[インテックス大阪4-5号館](https://maps.app.goo.gl/f4d2HgqXMdmDnwRw7)|
+|[ブルーマーケット13](https://buruaka.tumblr.com/)|09/29(日)|時間未定|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
+|[せんせーのアーカイブ12](http://www.puniket.com/bluearchive/)|10/14(月)|11:30～15:30|[大田区産業プラザPiO 大展示ホール](https://maps.app.goo.gl/wfqfAzvZjM7SZZsp6)|
+
+</div></details>
+
+<details>
+<summary>2025年</summary><div>
+
+|イベント名|開催日|開催時刻|会場|
+|:----|:----|:----|:----|
+|[青春の方舟 2](https://www.akaboo.jp/event/item/20199464.html)|02/11(火)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
 
 </div></details>
