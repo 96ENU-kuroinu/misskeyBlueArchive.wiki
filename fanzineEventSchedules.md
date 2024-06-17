@@ -26,6 +26,7 @@
 |[清渓川で会いましょう２](https://www.chgshow.org/)|04/21(日)|12:00～15:30|[川崎産業振興会館](https://maps.app.goo.gl/LWPqGo1BgL31VD3f7)|
 |[聖園ミカオンリー同人誌即売会『未完成な希望の君』](http://www.mamo.sakura.ne.jp/mikahbd/)|05/05(日)|11:30～14:30|[錦商会館6F](https://maps.app.goo.gl/XoUamnX4ARb21bMk6)|
 |[先生、名古屋でも頑張っていきましょう！ 2](https://bluearchive.delacreation.net)|06/08(土)|12:30～16:00|[名古屋国際会議場　展示室211+212](https://maps.app.goo.gl/tvrQ88B6sTPRgsLW7)|
+|[ブルーマーケット12](https://buruaka.tumblr.com//)|06/23(日)|11:00～15:00|[広島県立広島産業会館](https://maps.app.goo.gl/p8yu8hzb74dFAF6U8)|
 |[青春の方舟(福岡)](https://www.akaboo.jp/event/item/20197766.html)|07/15(月)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
 |[コミックマーケット104(夏コミ)](https://www.comiket.co.jp/info-a/C103/C103Info.html#N400)|08/11(日)|10:30～16:00|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
 |[青春の方舟 2024夏](https://www.aoboo.jp/event/item/p0108.html)|09/08(日)|11:00〜15:00|[インテックス大阪4-5号館](https://maps.app.goo.gl/f4d2HgqXMdmDnwRw7)|
@@ -40,5 +41,6 @@
 |イベント名|開催日|開催時刻|会場|
 |:----|:----|:----|:----|
 |[青春の方舟 2](https://www.akaboo.jp/event/item/20199464.html)|02/11(火)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
+|[先生、名古屋でも頑張っていきましょう！３](https://t.co/7h7RjKV2bR)|03/16(日)|時間未定|[ポートメッセなごや](https://maps.app.goo.gl/SHtScSDSuoTa8mbA9)|
 
 </div></details>
