@@ -1,6 +1,12 @@
 # ロゴ素材
 当Wiki管理人が作成したロゴ素材です。 公式画像をそのまま使いにくい場合などにどうぞ。
 
+## アテナ3号
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/athena3_1.png" width="200px">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/athena3_2.png" width="200px">
+</div>
+
 ## ヴァルキューレ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_valkyrie.png" width="200px">
@@ -30,6 +36,11 @@
 ## ハルナの帽子のエンブレム
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_harunaCapEmblem.png" width="200px">
+</div>
+
+## ハレのパーカーのロゴ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_hare_parka.png" width="200px">
 </div>
 
 ## ミレニアムサイエンススクール

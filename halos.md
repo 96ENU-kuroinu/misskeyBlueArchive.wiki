@@ -83,6 +83,11 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kanna.png" width="200px">
 </div>
 
+## コタマ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kotama.png" width="200px">
+</div>
+
 ## コトリ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_kotori.png" width="200px">
@@ -236,6 +241,11 @@
 ## ハルナ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_haruna.png" width="200px">
+</div>
+
+## ハレ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hare.png" width="200px">
 </div>
 
 ## ヒヨリ
