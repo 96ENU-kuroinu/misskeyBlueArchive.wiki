@@ -248,9 +248,19 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hare.png" width="200px">
 </div>
 
+## ヒマリ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_himari.png" width="200px">
+</div>
+
 ## ヒヨリ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_hiyori.png" width="200px">
+</div>
+
+## フブキ
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_fubuki.png" width="200px">
 </div>
 
 ## ホシノ
@@ -262,6 +272,11 @@
 
 <details>
 <summary>ま行</summary><div>
+
+## マコト
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/halo_makoto.png" width="200px">
+</div>
 
 ## マシロ
 <div style="text-align:center">

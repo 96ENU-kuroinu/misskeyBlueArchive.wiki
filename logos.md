@@ -12,6 +12,19 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_valkyrie.png" width="200px">
 </div>
 
+## ヴェリタス コンソールAA
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_veritas_console.png" width="200px">
+</div>
+コピペ用テキスト
+```txt
+          __   __     ____   ____    _       __
+/\   /\  /__\ / _\   /_   \ /_   \  / \     / _\
+\ \ / / /_\  / /_\\   / /\/  / /\/ / /\\    \ \
+ \ | / //_  /  _ \ /\/ /_   / /   /  __ \ /\/ /
+  \_/  \_/  \_/ \/ \_____\  \/    \_/  \/ \__/
+```
+
 ## エンジェル24
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_angel24.png" width="200px">
@@ -41,6 +54,11 @@
 ## ハレのパーカーのロゴ
 <div style="text-align:center">
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_hare_parka.png" width="200px">
+</div>
+
+## ヒマリ 車いすの車輪
+<div style="text-align:center">
+    <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_himari_wheel.png" width="200px">
 </div>
 
 ## ミレニアムサイエンススクール
