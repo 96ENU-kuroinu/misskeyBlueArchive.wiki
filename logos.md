@@ -17,6 +17,7 @@
     <img src="https://github.com/96ENU-kuroinu/misskeyBlueArchive/wiki/images/logo_veritas_console.png" width="200px">
 </div>
 コピペ用テキスト
+
 ```txt
           __   __     ____   ____    _       __
 /\   /\  /__\ / _\   /_   \ /_   \  / \     / _\
