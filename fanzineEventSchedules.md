@@ -32,6 +32,7 @@
 |[青春の方舟 2024夏](https://www.aoboo.jp/event/item/p0108.html)|09/08(日)|11:00〜15:00|[インテックス大阪4-5号館](https://maps.app.goo.gl/f4d2HgqXMdmDnwRw7)|
 |[ブルーマーケット13](https://buruaka.tumblr.com/)|09/29(日)|時間未定|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
 |[せんせーのアーカイブ12](http://www.puniket.com/bluearchive/)|10/14(月)|11:30～15:30|[大田区産業プラザPiO 大展示ホール](https://maps.app.goo.gl/wfqfAzvZjM7SZZsp6)|
+|[先生一緒に九州にいきませんか](http://www.godosai.com/aoharu/20241117.html)|11/17(日)|11:30～16:30|[佐賀市文化会館](https://maps.app.goo.gl/VLd49tKF6kdHcEs49)|
 
 </div></details>
 
@@ -40,7 +41,14 @@
 
 |イベント名|開催日|開催時刻|会場|
 |:----|:----|:----|:----|
+|[ブルーマーケット14](https://buruaka.tumblr.com/)|01/12(日)|11:00～14:30|[名古屋国際会議場白鳥ホール](https://maps.app.goo.gl/tgo8jBNVd4PRGn5p8)|
+|[ブルーマーケット15](https://buruaka.tumblr.com/)|01/19(日)|11:00～14:30|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
+|[青春の方舟 2025冬](https://www.aoboo.jp/event/item/p0117.html)|01/19(日)|11:00〜15:00|[インテックス大阪](https://maps.app.goo.gl/f4d2HgqXMdmDnwRw7)|
 |[青春の方舟 2](https://www.akaboo.jp/event/item/20199464.html)|02/11(火)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
+|[ブルーマーケット16](https://buruaka.tumblr.com/)|02/16(日)|時間未定|[金沢勤労者プラザ](https://maps.app.goo.gl/DpPwBoq6UfWpsSVt9)|
+|[ブルアカ・ゲーム開発部オンリー「ミッションコンプリート！」](https://t.co/iCkji1YJbv)|02/22(土)|時間未定|[川崎産業振興会館](https://maps.app.goo.gl/LWPqGo1BgL31VD3f7)|
 |[先生、名古屋でも頑張っていきましょう！３](https://t.co/7h7RjKV2bR)|03/16(日)|時間未定|[ポートメッセなごや](https://maps.app.goo.gl/SHtScSDSuoTa8mbA9)|
+|[せんせーのアーカイブ13](http://www.puniket.com/bluearchive/)|03/16(日)|11:30～15:30|[大田区産業プラザPiO 大展示ホール](https://maps.app.goo.gl/wfqfAzvZjM7SZZsp6)|
+|[青春の方舟 3](https://www.akaboo.jp/event/item/20200211.html)|07/06(日)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
 
 </div></details>
