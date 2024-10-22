@@ -1,5 +1,5 @@
 # 関連Discordサーバ一覧
-+ [ブルーアーカイブ総合 避難所](https://discord.gg/PqwpqKtC)
++ [ブルーアーカイブ総合 避難所](https://discord.gg/Ws5g6FxzNA)
     + Misskeyが不安定になったり、サーバダウンしたりした場合に連絡するための場所
     + その他、VCをつないでゲームをしたりしている模様
 
