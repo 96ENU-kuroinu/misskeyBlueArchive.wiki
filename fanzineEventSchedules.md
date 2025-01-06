@@ -44,11 +44,18 @@
 |[ブルーマーケット14](https://buruaka.tumblr.com/)|01/12(日)|11:00～14:30|[名古屋国際会議場白鳥ホール](https://maps.app.goo.gl/tgo8jBNVd4PRGn5p8)|
 |[ブルーマーケット15](https://buruaka.tumblr.com/)|01/19(日)|11:00～14:30|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
 |[青春の方舟 2025冬](https://www.aoboo.jp/event/item/p0117.html)|01/19(日)|11:00〜15:00|[インテックス大阪](https://maps.app.goo.gl/f4d2HgqXMdmDnwRw7)|
+|[黒崎コユキオンリー「幸せ運ぶ白詰草」](https://x.com/koyukiseminar)|02/08(土)|時間未定|[イベントスペースリドル](https://maps.app.goo.gl/i8CH4g8aSfPeuYkVA)|
 |[青春の方舟 2](https://www.akaboo.jp/event/item/20199464.html)|02/11(火)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
 |[ブルーマーケット16](https://buruaka.tumblr.com/)|02/16(日)|時間未定|[金沢勤労者プラザ](https://maps.app.goo.gl/DpPwBoq6UfWpsSVt9)|
-|[ブルアカ・ゲーム開発部オンリー「ミッションコンプリート！」](https://t.co/iCkji1YJbv)|02/22(土)|時間未定|[川崎産業振興会館](https://maps.app.goo.gl/LWPqGo1BgL31VD3f7)|
-|[先生、名古屋でも頑張っていきましょう！３](https://t.co/7h7RjKV2bR)|03/16(日)|時間未定|[ポートメッセなごや](https://maps.app.goo.gl/SHtScSDSuoTa8mbA9)|
+|[ブルアカ・ゲーム開発部オンリー「ミッションコンプリート！」](https://t.co/iCkji1YJbv)|02/22(土)|12:00～15:00|[川崎産業振興会館](https://maps.app.goo.gl/LWPqGo1BgL31VD3f7)|
+|[Blue Creation](https://x.com/blue_cre)|02/23(日)|11:00～15:00|[池袋サンシャインシティ](https://maps.app.goo.gl/u7k8KrJLYJpxNnYJ7)|
 |[せんせーのアーカイブ13](http://www.puniket.com/bluearchive/)|03/16(日)|11:30～15:30|[大田区産業プラザPiO 大展示ホール](https://maps.app.goo.gl/wfqfAzvZjM7SZZsp6)|
+|[ブルアカ百合オンリー「青春キャンバス」](https://www.lovefes.info/blue.htm)|03/23(日)|時間未定|[東京都立産業貿易センター浜松町館](https://maps.app.goo.gl/JYTsMpcLadVrvmSb8)|
+|[ブルーマーケット17](https://sunrise-kyoto.tumblr.com/)|04/05(土)|12:00～15:00|[京都市勧業館 みやこめっせ](https://maps.app.goo.gl/a14EHFhj2ZwqXBCs9)|
+|[COMIC1★26](https://app.circle.ms/CEvent/Detail/21437)|04/27(日)|11:00～15:00|[東京ビッグサイト](https://maps.app.goo.gl/Cp3ZyfheQwjqDAwRA)|
+|[ブルーマーケット18](https://rikukaikuma.tumblr.com/)|04/29(火)|11:00～15:00|[東京都立産業貿易台東館](https://maps.app.goo.gl/iYUZ3rJLErEq6Y4w7)|
+|[先生、名古屋でも頑張っていきましょう！３](https://t.co/7h7RjKV2bR)|05/10(土)|時間未定|[ポートメッセなごや](https://maps.app.goo.gl/SHtScSDSuoTa8mbA9)|
+|[ブルアカ百合オンリー「青春キャンバス」](https://www.lovefes.info/blue.htm)|06/29(日)|時間未定|[大田区産業プラザPiO](https://maps.app.goo.gl/wfqfAzvZjM7SZZsp6)|
 |[青春の方舟 3](https://www.akaboo.jp/event/item/20200211.html)|07/06(日)|12:00～16:00|[マリンメッセ福岡A館](https://maps.app.goo.gl/ic7HUEPP5NJGSceFA)|
 
 </div></details>
